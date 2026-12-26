@@ -1,0 +1,5 @@
+Attendance_History/
+*.tmp
+~$*.xlsx
+__pycache__/
+*.pyc
